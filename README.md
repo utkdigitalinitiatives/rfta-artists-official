@@ -16,6 +16,11 @@ Canopy is an experimental application that will standup a browseable and searcha
 
 ## Technical Stuff
 
+Netlify temporarily publishes a redirect to the collection instead of building
+the Next.js app. To restore the app after the collection manifest is fixed,
+remove the temporary build settings and redirect from `netlify.toml` so Netlify
+can use its Next.js build settings again.
+
 ```shell
 # installation
 npm install
