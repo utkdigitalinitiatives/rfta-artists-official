@@ -1,5 +1,12 @@
+[build]
+    command = "true"
+    publish = "public"
+
+[build.environment]
+    NETLIFY_NEXT_PLUGIN_SKIP = "true"
+
 [[redirects]]
     from = "/*"
-    to = "digital.lib.utk.edu/rftaart"
-    status = 301
+    to = "https://digital.lib.utk.edu/rftaart"
+    status = 302
     force = true
